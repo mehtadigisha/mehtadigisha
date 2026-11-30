@@ -13,7 +13,7 @@ I build practical projects that combine machine learning with web development, a
 - 🧠 Strengthening my machine learning foundations (model evaluation, feature engineering, deployment)
 - 👁️ Exploring computer vision with YOLOv8 and OpenCV
 - 🌐 Building full-stack apps with Django and React
-- 📚 Preparing for higher studies (GRE / GATE / [update as relevant])
+- 📚 Preparing for higher studies (GRE / GATE / ILETS)
 
 ## 🛠️ Tech Stack
 
